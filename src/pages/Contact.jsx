@@ -40,7 +40,7 @@ const Contact = () => {
       body: JSON.stringify({
         chat_id: CHAT_ID,
         text: text,
-        parse_mode: "Markdown",
+        // parse_mode: "Markdown",
       }),
     });
 
